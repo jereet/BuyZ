@@ -88,6 +88,7 @@ flowchart LR
 
 ```text
 BuyZ/
+├── README.md
 ├── AGENTS.md
 ├── docs/
 │   ├── README.md
