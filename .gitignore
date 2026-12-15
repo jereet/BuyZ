@@ -1,0 +1,19 @@
+# Plan de tareas local
+tasks.md
+
+# Dependencias y builds
+node_modules/
+dist/
+build/
+.expo/
+.turbo/
+
+# Variables de entorno locales
+.env
+.env.local
+.env.*.local
+
+# Logs y temporales
+*.log
+.DS_Store
+Thumbs.db
