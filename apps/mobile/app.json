@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Buyz",
+    "slug": "buyz",
+    "scheme": "buyz",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F766E"
+      }
+    }
+  }
+}
