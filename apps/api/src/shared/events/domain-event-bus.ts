@@ -1,4 +1,4 @@
-import { Injectable } from '@nestjs/common';
+import { Inject, Injectable } from '@nestjs/common';
 import { EventEmitter2 } from '@nestjs/event-emitter';
 import { DomainEventName, DomainEventPayloadMap } from '@buyz/contracts';
 
@@ -13,7 +13,7 @@ export interface IDomainEventBus {
 
 @Injectable()
 export class NestDomainEventBus implements IDomainEventBus {
-  constructor(private readonly emitter: EventEmitter2) {}
+  constructor(@Inject(EventEmitter2) private readonly emitter: EventEmitter2) {}
 
   async emit<K extends DomainEventName>(
     event: K,

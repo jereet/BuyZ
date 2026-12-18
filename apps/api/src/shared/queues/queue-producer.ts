@@ -1,4 +1,4 @@
-import { Injectable, OnModuleDestroy } from '@nestjs/common';
+import { Inject, Injectable, OnModuleDestroy } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { JobsOptions, Queue } from 'bullmq';
 import { QueueJobPayloadMap, QueueName } from '@buyz/contracts';
@@ -18,7 +18,7 @@ export class BullMqQueueProducer implements IQueueProducer, OnModuleDestroy {
   private readonly queues = new Map<QueueName, Queue>();
   private readonly connection: { host: string; port: number };
 
-  constructor(config: ConfigService) {
+  constructor(@Inject(ConfigService) config: ConfigService) {
     this.connection = {
       host: config.get<string>('REDIS_HOST') ?? 'localhost',
       port: Number(config.get<string>('REDIS_PORT') ?? 6379),
