@@ -6,6 +6,6 @@
     "moduleResolution": "bundler",
     "noEmit": true
   },
-  "include": ["App.tsx", "src/**/*"],
+  "include": ["index.ts", "App.tsx", "src/**/*"],
   "exclude": ["node_modules"]
 }

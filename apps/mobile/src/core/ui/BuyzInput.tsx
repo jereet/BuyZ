@@ -15,7 +15,8 @@ export interface BuyzInputProps extends TextInputProps {
   containerStyle?: ViewStyle;
 }
 
-export const BuyzInput = forwardRef<TextInput, BuyzInputProps>(function BuyzInput(
+export const BuyzInput = forwardRef<React.ComponentRef<typeof TextInput>, BuyzInputProps>(
+  function BuyzInput(
   { label, error, containerStyle, style, onFocus, onBlur, editable = true, ...rest },
   ref,
 ) {
